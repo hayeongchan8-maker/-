@@ -1,0 +1,4 @@
+# Netlify 설정: 빌드 없이 이 폴더의 index.html을 그대로 올려요.
+[build]
+  publish = "."
+  command = ""
